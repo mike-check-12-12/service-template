@@ -1,0 +1,8 @@
+apiVersion: port.io/v1
+kind: Component
+metadata:
+  name: SERVICE_NAME
+spec:
+  type: service
+  lifecycle: development
+  owner: TEAM_NAME
