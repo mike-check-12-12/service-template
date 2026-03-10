@@ -128,7 +128,7 @@ jobs:
             -H "Content-Type: application/json" \
             -d '{
               "identifier": "${{ env.SERVICE_NAME }}-'${ENVIRONMENT}'",
-              "title": "${{ env.SERVICE_NAME }} ('${ENVIRONMENT}')",
+              "title": "${{ env.SERVICE_NAME }} → '${ENVIRONMENT}'",
               "properties": {
                 "version": "${{ env.VERSION }}",
                 "status": "Healthy",
